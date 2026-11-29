@@ -38,6 +38,7 @@ skills/
   lambdatest/    test frameworks: pytest, Jest, Playwright, ...        MIT
   trailofbits/   modern Python and C++, property and mutation
                  testing, fuzzing                                      CC BY-SA 4.0
+  rsa-watch/     RSA dependency inventory and readiness report         MIT, edited
 evals/           tasks and pass criteria for each skill, and a runner
 scripts/         source pinning, drift check, release build
 sources.json     upstream repository, commit and sha256 of every copied file
@@ -60,6 +61,7 @@ them are entry points with short names: `spec`, `plan`, `build`, `test`, `review
 | `skills/callstack/` | MIT | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) |
 | `skills/lambdatest/` | MIT | [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) |
 | `skills/trailofbits/` | CC BY-SA 4.0 | [trailofbits/skills](https://github.com/trailofbits/skills), made by Trail of Bits |
+| `skills/rsa-watch/` | MIT | [chrisfusillo/rsa-watch](https://github.com/chrisfusillo/rsa-watch), edited |
 
 Each folder carries its license text and a README with the source commit. Files under
 `skills/trailofbits/` are unchanged and stay under CC BY-SA 4.0; an adaptation of them must be

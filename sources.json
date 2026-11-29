@@ -3400,6 +3400,64 @@
         }
       ],
       "attribution": "Made by Trail of Bits, CC BY-SA 4.0, https://github.com/trailofbits/skills; unchanged; keep this notice and the license when serving"
+    },
+    {
+      "id": "rsa-watch",
+      "repository": "https://github.com/chrisfusillo/rsa-watch",
+      "commit": "3b84db833e575287c5115c732b21f13b5d5b26e5",
+      "license": "MIT",
+      "modified": true,
+      "folder": "skills/rsa-watch",
+      "changes": "Two lines of the operating boundaries are reworded so the skill names no particular product: the list of tools not to invoke says \"dedicated security analysis products or code-security services\" instead of naming two products, and the secret exclusions say \"infrastructure-as-code state/plan files\" instead of naming one tool. Front matter gains source fields.",
+      "attribution": "RSA Watch by Chris Fusillo, MIT, https://github.com/chrisfusillo/rsa-watch (edited)",
+      "mappings": [
+        {
+          "upstream": "LICENSE",
+          "local": "skills/rsa-watch/LICENSE"
+        },
+        {
+          "upstream": "rsa-watch/",
+          "local": "skills/rsa-watch/rsa-watch/"
+        }
+      ],
+      "files": [
+        {
+          "upstream": "LICENSE",
+          "sha256": "ea11d733d9175070c5137e1905c854d949075b0951fa63f2f3e3d53066f0f66c",
+          "local": "skills/rsa-watch/LICENSE",
+          "local_sha256": "ea11d733d9175070c5137e1905c854d949075b0951fa63f2f3e3d53066f0f66c"
+        },
+        {
+          "upstream": "rsa-watch/LICENSE",
+          "sha256": "ea11d733d9175070c5137e1905c854d949075b0951fa63f2f3e3d53066f0f66c",
+          "local": "skills/rsa-watch/rsa-watch/LICENSE",
+          "local_sha256": "ea11d733d9175070c5137e1905c854d949075b0951fa63f2f3e3d53066f0f66c"
+        },
+        {
+          "upstream": "rsa-watch/SKILL.md",
+          "sha256": "5c60ac8bb5522d165f217609918be0e890a97bda968163f93d20b1744c4fbb4a",
+          "local": "skills/rsa-watch/rsa-watch/SKILL.md",
+          "local_sha256": "b6b516acbc12f955b6ce8854d34c28f574bbeccb81ee6bf01a15e80fdd74518c"
+        },
+        {
+          "upstream": "rsa-watch/references/coverage.md",
+          "sha256": "aae3b71af069def3a025306dfd8e1c15360b88070fc0b2acf4ec40cad8397a65",
+          "local": "skills/rsa-watch/rsa-watch/references/coverage.md",
+          "local_sha256": "aae3b71af069def3a025306dfd8e1c15360b88070fc0b2acf4ec40cad8397a65"
+        },
+        {
+          "upstream": "rsa-watch/references/interpretation.md",
+          "sha256": "98b883be43d41644720a97d6215c9f62c30674cfc767e546970dcb29fadcd418",
+          "local": "skills/rsa-watch/rsa-watch/references/interpretation.md",
+          "local_sha256": "98b883be43d41644720a97d6215c9f62c30674cfc767e546970dcb29fadcd418"
+        },
+        {
+          "upstream": "rsa-watch/references/report-template.md",
+          "sha256": "21a7b4d99c6147150b70f262dc07328f540dd704be09e2ed09ab9b3aa6c31751",
+          "local": "skills/rsa-watch/rsa-watch/references/report-template.md",
+          "local_sha256": "21a7b4d99c6147150b70f262dc07328f540dd704be09e2ed09ab9b3aa6c31751"
+        }
+      ]
     }
   ]
 }

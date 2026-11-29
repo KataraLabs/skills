@@ -22,6 +22,9 @@
     },
     "skills/trailofbits": {
       "kind": "workflow"
+    },
+    "skills/rsa-watch": {
+      "kind": "workflow"
     }
   },
   "default_on": [
