@@ -3404,7 +3404,7 @@
     {
       "id": "rsa-watch",
       "repository": "https://github.com/chrisfusillo/rsa-watch",
-      "commit": "3b84db833e575287c5115c732b21f13b5d5b26e5",
+      "commit": "e84b931ebab0968f622bdfb1a8b749fadb7d68a3",
       "license": "MIT",
       "modified": true,
       "folder": "skills/rsa-watch",

@@ -44,7 +44,7 @@ skills/trailofbits/
 skills/rsa-watch/
   RSA Watch by Chris Fusillo
   https://github.com/chrisfusillo/rsa-watch
-  Commit 3b84db833e575287c5115c732b21f13b5d5b26e5 (version 0.1.0)
+  Commit e84b931ebab0968f622bdfb1a8b749fadb7d68a3 (version 0.1.0)
   MIT License, Copyright (c) 2026 Chris Fusillo (skills/rsa-watch/LICENSE)
   Modified: two lines of the operating boundaries are reworded so the skill
   names no particular product or tool. The front matter gains source fields.

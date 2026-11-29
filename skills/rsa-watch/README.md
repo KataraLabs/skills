@@ -1,7 +1,7 @@
 # RSA Watch
 
 Source: https://github.com/chrisfusillo/rsa-watch, commit
-3b84db833e575287c5115c732b21f13b5d5b26e5 (version 0.1.0). MIT License, Copyright (c) 2026 Chris
+e84b931ebab0968f622bdfb1a8b749fadb7d68a3 (version 0.1.0). MIT License, Copyright (c) 2026 Chris
 Fusillo; the license text is in [LICENSE](LICENSE).
 
 A passive, read-only inventory of a project's RSA dependencies, written up as a local readiness
